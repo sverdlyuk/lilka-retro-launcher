@@ -229,7 +229,7 @@ local BIN_SIZES = {
     ["/sd/apps/gwenesis.bin"] = 1002736,
     ["/sd/apps/pico8.bin"] = 623184,
     ["/sd/apps/snes9x.bin"] = 567760,
-    ["/sd/apps/zxlilka.bin"] = 1667408,
+    ["/sd/apps/zxlilka.bin"] = 1667440,
 }
 
 -- ns — це configNs для retro-go (яке ядро запускати).
