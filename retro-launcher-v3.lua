@@ -6,8 +6,24 @@
 --    2) викликає util.multiboot(bin, "rg <rom>").
 --  retro-core/gwenesis/snes9x/... читають boot.json і стартують потрібне ядро.
 --  ZX Spectrum (zxlilka) — не retro-go: стартує напряму, без boot.json.
+--
+--  Де лежать ігри (SD-картка):
+--    NES ................ /sd/roms/nes     .nes
+--    PC Engine .......... /sd/roms/pce     .pce
+--    Game Boy / Color ... /sd/roms/gb      .gb .gbc
+--    Master System ...... /sd/roms/sms     .sms
+--    Game Gear .......... /sd/roms/gg      .gg
+--    ColecoVision ....... /sd/roms/col     .col
+--    Atari Lynx ......... /sd/roms/lnx     .lnx
+--    Mega Drive ......... /sd/roms/md      .gen .md
+--    SNES ............... /sd/roms/snes    .smc .sfc
+--    PICO-8 ............. /sd/roms/pico8   .p8 .png
+--    Commodore 64 ....... /sd/roms/c64     .prg .crt .t64 .d64 .zip .x64 .g64
+--    Duke Nukem 3D ...... /sd/roms/duke3d  .grp .zip
+--    ZX Spectrum ........ /sd/zxlilka      .tap .tzx .sna .z80
+--                         (гру обирають у меню емулятора, шлях зашитий у zxlilka)
+--  Ядра (.bin) лаунчер сам качає в /sd/apps при першому запуску.
 -- ============================================================================
-
 -- ============================================================================
 --  Вбудований UI (колишній menu.lua)
 -- ============================================================================
