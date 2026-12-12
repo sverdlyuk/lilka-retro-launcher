@@ -24,6 +24,7 @@
 --                         (гру обирають у меню емулятора, шлях зашитий у zxlilka)
 --  Ядра (.bin) лаунчер сам качає в /sd/apps при першому запуску.
 -- ============================================================================
+
 -- ============================================================================
 --  Вбудований UI (колишній menu.lua)
 -- ============================================================================
@@ -245,7 +246,7 @@ local BIN_SIZES = {
     ["/sd/apps/gwenesis.bin"] = 1002736,
     ["/sd/apps/pico8.bin"] = 623184,
     ["/sd/apps/snes9x.bin"] = 567760,
-    ["/sd/apps/zxlilka.bin"] = 1667440,
+    ["/sd/apps/zxlilka.bin"] = 1667408,
 }
 
 -- ns — це configNs для retro-go (яке ядро запускати).
@@ -274,7 +275,7 @@ local PLATFORMS = {
      bin = "/sd/apps/frodo.bin",      url = BIN_BASE .. "/frodo.bin"},
     {name = "Duke Nukem 3D",    ns = "duke3d",   dir = "/sd/roms/duke3d", exts = {"grp", "zip"},
      bin = "/sd/apps/duke3d-go.bin",  url = BIN_BASE .. "/duke3d-go.bin"},
-    {name = "ZX Spectrum",      native = true,
+    {name = "ZX Spectrum (ESPectrum)", native = true,
      bin = "/sd/apps/zxlilka.bin",    url = BIN_BASE .. "/zxlilka.bin"},
 }
 
